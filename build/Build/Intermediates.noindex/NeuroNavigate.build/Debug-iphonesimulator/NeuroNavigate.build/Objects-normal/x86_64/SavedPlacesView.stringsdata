@@ -1,0 +1,48 @@
+{
+  "source": "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/UI/SavedPlacesView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Saved Places",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 20
+        }
+      },
+      {
+        "comment": "",
+        "key": "Your Recent Stories",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 44
+        }
+      },
+      {
+        "comment": "",
+        "key": "Saved Places",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 64
+        }
+      },
+      {
+        "comment": "",
+        "key": "Saved Restaurants",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 83
+        }
+      },
+      {
+        "comment": "",
+        "key": "Read",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 146
+        }
+      }
+    ]
+  },
+  "version": 1
+}

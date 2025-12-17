@@ -1,0 +1,30 @@
+{
+  "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/Backend/YelpAIServices.swift" : {
+    "const-values" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/YelpAIServices.swiftconstvalues",
+    "dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/YelpAIServices.d",
+    "diagnostics" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/YelpAIServices.dia",
+    "object" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/YelpAIServices.o",
+    "swift-dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/YelpAIServices.swiftdeps"
+  },
+  "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/Backend/YelpAITransport.swift" : {
+    "const-values" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/YelpAITransport.swiftconstvalues",
+    "dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/YelpAITransport.d",
+    "diagnostics" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/YelpAITransport.dia",
+    "object" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/YelpAITransport.o",
+    "swift-dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/YelpAITransport.swiftdeps"
+  },
+  "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/Models/ChildProfile.swift" : {
+    "const-values" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/ChildProfile.swiftconstvalues",
+    "dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/ChildProfile.d",
+    "diagnostics" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/ChildProfile.dia",
+    "object" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/ChildProfile.o",
+    "swift-dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/ChildProfile.swiftdeps"
+  },
+  "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/Models/DataModels.swift" : {
+    "const-values" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/DataModels.swiftconstvalues",
+    "dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/DataModels.d",
+    "diagnostics" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/DataModels.dia",
+    "object" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/DataModels.o",
+    "swift-dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/DataModels.swiftdeps"
+  }
+}

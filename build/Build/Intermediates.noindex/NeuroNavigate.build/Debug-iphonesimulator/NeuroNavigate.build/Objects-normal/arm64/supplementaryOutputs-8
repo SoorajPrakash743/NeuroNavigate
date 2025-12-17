@@ -1,0 +1,23 @@
+{
+  "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/UI/BuildItineraryView.swift" : {
+    "const-values" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/BuildItineraryView.swiftconstvalues",
+    "dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/BuildItineraryView.d",
+    "diagnostics" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/BuildItineraryView.dia",
+    "object" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/BuildItineraryView.o",
+    "swift-dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/BuildItineraryView.swiftdeps"
+  },
+  "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/UI/Components/SensoryBadge.swift" : {
+    "const-values" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/SensoryBadge.swiftconstvalues",
+    "dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/SensoryBadge.d",
+    "diagnostics" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/SensoryBadge.dia",
+    "object" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/SensoryBadge.o",
+    "swift-dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/SensoryBadge.swiftdeps"
+  },
+  "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/UI/Components/StatusBar.swift" : {
+    "const-values" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/StatusBar.swiftconstvalues",
+    "dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/StatusBar.d",
+    "diagnostics" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/StatusBar.dia",
+    "object" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/StatusBar.o",
+    "swift-dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/StatusBar.swiftdeps"
+  }
+}

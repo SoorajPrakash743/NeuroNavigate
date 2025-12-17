@@ -1,0 +1,23 @@
+{
+  "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/App/AppSession.swift" : {
+    "const-values" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/AppSession.swiftconstvalues",
+    "dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/AppSession.d",
+    "diagnostics" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/AppSession.dia",
+    "object" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/AppSession.o",
+    "swift-dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/AppSession.swiftdeps"
+  },
+  "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/App/RootView.swift" : {
+    "const-values" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/RootView.swiftconstvalues",
+    "dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/RootView.d",
+    "diagnostics" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/RootView.dia",
+    "object" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/RootView.o",
+    "swift-dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/RootView.swiftdeps"
+  },
+  "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/Backend/JSONTools.swift" : {
+    "const-values" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/JSONTools.swiftconstvalues",
+    "dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/JSONTools.d",
+    "diagnostics" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/JSONTools.dia",
+    "object" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/JSONTools.o",
+    "swift-dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/arm64/JSONTools.swiftdeps"
+  }
+}

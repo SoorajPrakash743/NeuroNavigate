@@ -1,0 +1,23 @@
+{
+  "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/UI/MoodSelectionView.swift" : {
+    "const-values" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/MoodSelectionView.swiftconstvalues",
+    "dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/MoodSelectionView.d",
+    "diagnostics" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/MoodSelectionView.dia",
+    "object" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/MoodSelectionView.o",
+    "swift-dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/MoodSelectionView.swiftdeps"
+  },
+  "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/UI/NotificationsView.swift" : {
+    "const-values" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/NotificationsView.swiftconstvalues",
+    "dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/NotificationsView.d",
+    "diagnostics" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/NotificationsView.dia",
+    "object" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/NotificationsView.o",
+    "swift-dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/NotificationsView.swiftdeps"
+  },
+  "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/UI/PermissionsView.swift" : {
+    "const-values" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/PermissionsView.swiftconstvalues",
+    "dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/PermissionsView.d",
+    "diagnostics" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/PermissionsView.dia",
+    "object" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/PermissionsView.o",
+    "swift-dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/PermissionsView.swiftdeps"
+  }
+}

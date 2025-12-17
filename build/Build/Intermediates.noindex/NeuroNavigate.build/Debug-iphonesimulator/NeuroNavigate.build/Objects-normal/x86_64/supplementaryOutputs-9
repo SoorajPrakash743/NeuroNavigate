@@ -1,0 +1,23 @@
+{
+  "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/UI/SavedPlacesView.swift" : {
+    "const-values" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/SavedPlacesView.swiftconstvalues",
+    "dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/SavedPlacesView.d",
+    "diagnostics" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/SavedPlacesView.dia",
+    "object" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/SavedPlacesView.o",
+    "swift-dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/SavedPlacesView.swiftdeps"
+  },
+  "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/UI/SplashView.swift" : {
+    "const-values" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/SplashView.swiftconstvalues",
+    "dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/SplashView.d",
+    "diagnostics" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/SplashView.dia",
+    "object" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/SplashView.o",
+    "swift-dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/SplashView.swiftdeps"
+  },
+  "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/UI/WrapChipsView.swift" : {
+    "const-values" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/WrapChipsView.swiftconstvalues",
+    "dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/WrapChipsView.d",
+    "diagnostics" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/WrapChipsView.dia",
+    "object" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/WrapChipsView.o",
+    "swift-dependencies" : "/Users/muru/Documents/NewNeuro/NeuroNavigate/build/Build/Intermediates.noindex/NeuroNavigate.build/Debug-iphonesimulator/NeuroNavigate.build/Objects-normal/x86_64/WrapChipsView.swiftdeps"
+  }
+}

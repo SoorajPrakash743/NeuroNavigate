@@ -1,0 +1,304 @@
+{
+  "source": "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/UI/CreateProfileFlowView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Step %lld of 6",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 97
+        }
+      },
+      {
+        "comment": "",
+        "key": "Create Profile",
+        "location": {
+          "startingColumn": 57,
+          "startingLine": 94
+        }
+      },
+      {
+        "comment": "",
+        "key": "Edit Profile",
+        "location": {
+          "startingColumn": 76,
+          "startingLine": 94
+        }
+      },
+      {
+        "comment": "",
+        "key": "Child's Name",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 151
+        }
+      },
+      {
+        "comment": "",
+        "key": "Enter name",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 155
+        }
+      },
+      {
+        "comment": "",
+        "key": "Choose Avatar",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 170
+        }
+      },
+      {
+        "comment": "",
+        "key": "👤",
+        "location": {
+          "startingColumn": 51,
+          "startingLine": 186
+        }
+      },
+      {
+        "comment": "",
+        "key": "Noise Sensitivity",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 205
+        }
+      },
+      {
+        "comment": "",
+        "key": "Noise",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 210
+        }
+      },
+      {
+        "comment": "",
+        "key": "Lighting Sensitivity",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 221
+        }
+      },
+      {
+        "comment": "",
+        "key": "Lighting",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 226
+        }
+      },
+      {
+        "comment": "",
+        "key": "Sensory Triggers",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 237
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add trigger",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 265
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 275
+        }
+      },
+      {
+        "comment": "",
+        "key": "Safe Foods",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 306
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add food",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 334
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 344
+        }
+      },
+      {
+        "comment": "",
+        "key": "Dietary Restrictions",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 364
+        }
+      },
+      {
+        "comment": "",
+        "key": "Allergies",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 389
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add allergy",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 417
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 427
+        }
+      },
+      {
+        "comment": "",
+        "key": "Communication Mode",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 457
+        }
+      },
+      {
+        "comment": "",
+        "key": "Communication",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 462
+        }
+      },
+      {
+        "comment": "",
+        "key": "Language",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 472
+        }
+      },
+      {
+        "comment": "",
+        "key": "Translation Needed",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 490
+        }
+      },
+      {
+        "comment": "",
+        "key": "Routine Preference",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 509
+        }
+      },
+      {
+        "comment": "",
+        "key": "Routine",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 514
+        }
+      },
+      {
+        "comment": "",
+        "key": "Wait Time Tolerance",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 524
+        }
+      },
+      {
+        "comment": "",
+        "key": "Wait",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 529
+        }
+      },
+      {
+        "comment": "",
+        "key": "Seating Preference",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 539
+        }
+      },
+      {
+        "comment": "",
+        "key": "Seating",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 544
+        }
+      },
+      {
+        "comment": "",
+        "key": "Profile Summary",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 564
+        }
+      },
+      {
+        "comment": "",
+        "key": "Back",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 599
+        }
+      },
+      {
+        "comment": "",
+        "key": "Save Profile",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 611
+        }
+      },
+      {
+        "comment": "",
+        "key": "Back",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 628
+        }
+      },
+      {
+        "comment": "",
+        "key": "Review",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 641
+        }
+      },
+      {
+        "comment": "",
+        "key": "Next",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 641
+        }
+      }
+    ]
+  },
+  "version": 1
+}

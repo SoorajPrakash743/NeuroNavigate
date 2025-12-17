@@ -1,0 +1,32 @@
+{
+  "source": "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/UI/SplashView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "NeuroNavigate",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 9
+        }
+      },
+      {
+        "comment": "",
+        "key": "Powered by Yelp",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 11
+        }
+      },
+      {
+        "comment": "",
+        "key": "Continue",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 15
+        }
+      }
+    ]
+  },
+  "version": 1
+}

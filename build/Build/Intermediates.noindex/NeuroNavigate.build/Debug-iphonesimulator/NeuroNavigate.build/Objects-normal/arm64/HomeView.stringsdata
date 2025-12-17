@@ -1,0 +1,56 @@
+{
+  "source": "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/UI/HomeView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Welcome",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 22
+        }
+      },
+      {
+        "comment": "",
+        "key": "Create a profile to get personalized recommendations",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 45
+        }
+      },
+      {
+        "comment": "",
+        "key": "Exploring as",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 28
+        }
+      },
+      {
+        "comment": "",
+        "key": "Create your child's profile to unlock personalized recommendations",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 96
+        }
+      },
+      {
+        "comment": "",
+        "key": "Get Started",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 89
+        }
+      },
+      {
+        "comment": "",
+        "key": "Create Profile",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 114
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,0 +1,64 @@
+{
+  "source": "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/UI/ItineraryHubView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Itineraries",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 41
+        }
+      },
+      {
+        "comment": "",
+        "key": "Upcoming",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "Past",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 84
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld Stops",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 147
+        }
+      },
+      {
+        "comment": "",
+        "key": "🍴",
+        "location": {
+          "startingColumn": 70,
+          "startingLine": 161
+        }
+      },
+      {
+        "comment": "",
+        "key": "🎨",
+        "location": {
+          "startingColumn": 106,
+          "startingLine": 161
+        }
+      },
+      {
+        "comment": "",
+        "key": "☕",
+        "location": {
+          "startingColumn": 115,
+          "startingLine": 161
+        }
+      }
+    ]
+  },
+  "version": 1
+}

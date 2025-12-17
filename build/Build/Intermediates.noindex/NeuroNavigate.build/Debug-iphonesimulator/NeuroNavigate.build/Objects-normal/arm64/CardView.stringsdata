@@ -1,0 +1,16 @@
+{
+  "source": "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/UI/Components/CardView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Card Content",
+        "location": {
+          "startingColumn": 1,
+          "startingLine": 14
+        }
+      }
+    ]
+  },
+  "version": 1
+}

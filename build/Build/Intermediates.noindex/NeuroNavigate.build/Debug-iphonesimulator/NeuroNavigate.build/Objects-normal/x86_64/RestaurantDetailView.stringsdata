@@ -1,0 +1,56 @@
+{
+  "source": "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/UI/RestaurantDetailView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Sensory Features",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 77
+        }
+      },
+      {
+        "comment": "",
+        "key": "Menu Analysis",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 100
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld%% Safe Match",
+        "location": {
+          "startingColumn": 58,
+          "startingLine": 121
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld%%",
+        "location": {
+          "startingColumn": 58,
+          "startingLine": 132
+        }
+      },
+      {
+        "comment": "",
+        "key": "Make Reservation",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 193
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add to Itinerary",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 203
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,0 +1,104 @@
+{
+  "source": "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/UI/ItineraryDetailView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Date",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 49
+        }
+      },
+      {
+        "comment": "",
+        "key": "Location",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 61
+        }
+      },
+      {
+        "comment": "",
+        "key": "Stops",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 73
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 77
+        }
+      },
+      {
+        "comment": "",
+        "key": "• %@",
+        "location": {
+          "startingColumn": 50,
+          "startingLine": 88
+        }
+      },
+      {
+        "comment": "",
+        "key": "Timeline",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 101
+        }
+      },
+      {
+        "comment": "",
+        "key": "🍴",
+        "location": {
+          "startingColumn": 86,
+          "startingLine": 149
+        }
+      },
+      {
+        "comment": "",
+        "key": "🎨",
+        "location": {
+          "startingColumn": 122,
+          "startingLine": 149
+        }
+      },
+      {
+        "comment": "",
+        "key": "☕",
+        "location": {
+          "startingColumn": 131,
+          "startingLine": 149
+        }
+      },
+      {
+        "comment": "",
+        "key": "Sensory Risks:",
+        "location": {
+          "startingColumn": 62,
+          "startingLine": 157
+        }
+      },
+      {
+        "comment": "",
+        "key": "• %@",
+        "location": {
+          "startingColumn": 66,
+          "startingLine": 162
+        }
+      },
+      {
+        "comment": "",
+        "key": "View Child-Friendly Version",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 182
+        }
+      }
+    ]
+  },
+  "version": 1
+}

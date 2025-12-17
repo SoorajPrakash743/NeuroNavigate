@@ -1,0 +1,40 @@
+{
+  "source": "/Users/muru/Documents/NewNeuro/NeuroNavigate/NeuroNavigate/UI/PlaceDetailsView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Sensory Insights",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 68
+        }
+      },
+      {
+        "comment": "",
+        "key": "Best Times to Visit",
+        "location": {
+          "startingColumn": 50,
+          "startingLine": 92
+        }
+      },
+      {
+        "comment": "",
+        "key": "Add to Itinerary",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 162
+        }
+      },
+      {
+        "comment": "",
+        "key": "Make Reservation",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 172
+        }
+      }
+    ]
+  },
+  "version": 1
+}
